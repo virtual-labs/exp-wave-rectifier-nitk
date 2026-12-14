@@ -22,6 +22,7 @@
     <li>Anand Singh | NITK</li>
     <li>Amrutha V, 4NM20CS027 | NMAMIT, Nitte </li>
     <li>Athmika bhat, 1SU19CS008 | Srinivas University </li>
+    <li>Vismaya M Kumar | NITK</li>
     <li>Akshaya | NITK</li>
     <li>Anusha B Salian | NITK</li>
   </ul></td>
