@@ -13,8 +13,9 @@
 | :--: | :----------------------: | :-----------------: |
 |  1   |  Amrutha V, 4NM20CS027   |    NMAMIT, Nitte    |
 |  2   | Athmika bhat, 1SU19CS008 | Srinivas University |
-|  3   |         Akshaya          |        NITK         |
-|  4   |     Anusha B Salian      |        NITK         |
+|  3   |         Vismaya M Kumar          |        NITK         |
+|  4   |         Akshaya          |        NITK         |
+|  5   |     Anusha B Salian      |        NITK         |
 
 ### Content Developers:
 
